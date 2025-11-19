@@ -1,0 +1,40 @@
+{
+  "name": "expressjs01",
+  "version": "1.0.0",
+  "description": "Backend for API fullstack",
+  "homepage": "https://github.com/Giang1043/Buoi04_CNPMM#readme",
+  "bugs": {
+    "url": "https://github.com/Giang1043/Buoi04_CNPMM/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Giang1043/Buoi04_CNPMM.git"
+  },
+  "license": "ISC",
+  "author": "Cao Cự Giang",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon ./src/server.js",
+    "start": "nodemon ./src/server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "express-validator": "^7.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.3",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "nodemon": "^3.1.11"
+  }
+}
